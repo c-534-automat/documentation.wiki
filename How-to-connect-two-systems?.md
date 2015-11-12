@@ -66,13 +66,40 @@ Let's start!
         "position":"INSERT_POSITION_CARD_IN_BOARD_HERE"
     },
     "user":{
-        "login":"INSERT_YOUR_EMAIL_HERE,
+        "login": "INSERT_YOUR_LOGIN_HERE",
+        "password": "INSERT_YOUR_PASSWORD_HERE"
     }
 }
 ```
 
-7. Uzupełniany konfiguracje w formacie json. 
-8. Klikamy w przycisk "Save & Exit".
+8. Click "Save".
+9. Click "Transformation" and paste this code:
+```Python
+cards = []
+for card in in_dict['cards']:
+    tags = ','.join([obj['name'] for obj in card['labels']])
+    if card['due']:
+        parts = card['due'][:10].split('-')
+        due_date = '/'.join([parts[1], parts[2], parts[0]])
+    else:
+        due_date = None
+    cards.append({
+        'TypeId': INSERT_LEANKT_TYPE_CARD_HERE,
+        'Title': card['name'],
+        'Description': card['desc'],
+        'DueDate': due_date,
+        'Tags': tags,
+        'ExternalSystemUrl': card['shortUrl']
+    })
+
+out_dict = {'data': cards}
+```
+9. On the Microservices list find newly created Microservice.
+
+Now you are all set! You can now run your Microservice. Just hit "Run":
+
+Please wait approx. 2-3 seconds and check Microservice logs:
+
 9. Na liście odnajdujemy nasz mikroserwis i klikamy w jego nazwę.
 10. Przechodzimy na zakładkę "Tranformations", gdzie piszemy kod transformacji w języku python. 
 11. Klikamy przycisk "Save" i pózniej "Run". 
