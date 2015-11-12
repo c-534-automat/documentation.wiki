@@ -8,6 +8,16 @@
 
 2. **Transformacja** jest to konwersja formatu danych otrzymanych przez konektor wejściowy do formatu danych, które mają być przesłane przez konektor wyjściowy.
 
+```Python
+servicenow_notification = in_dict.get('data')
+
+out_dict = {
+  "Title": servicenow_notification.get('short_description'),
+  "Description": servicenow_notification.get('description'),
+  "TypeId": 246277520,
+  "Priority": 1 
+}```
+
 3. **Konektor wejściowy** jest to część mikro serwisu, odpowiedzialna za pobieranie, wysyłanie danych. Obsługuje tylko jeden format danych.
 
 4. **Konektor wyjściowy** jest to część mikro serwisu, odpowiedzialna za wysyłanie danych. Obsługuje tylko jeden format danych.
