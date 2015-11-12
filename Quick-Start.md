@@ -1,11 +1,13 @@
-## 1. Welcome
+# Welcome
 **c-534.io is an Integration Platform as a Service to easily connect systems using REST API.**
 
-## 2. Basic Concepts
-1. **Microservice** - main part of the c-534.io platform. Can connect to almost any REST API available. It consists of 3 main parts: Input Connector, Transormation and Output Connector. See a diagram below:
+# Basic Concepts
+##Microservice 
+Main part of the c-534.io platform. Can connect to almost any REST API available. It consists of 3 main parts: Input Connector, Transormation and Output Connector. See a diagram below:
 ![](https://github.com/C-534/documentation/blob/master/images/02_microservice_diagram.png)
 
-2. 3. **Input/Output connector** - it's the mechanism used to exchange messages between systems of your choosing.
+##Input/Output connector
+It's the mechanism used to exchange messages between systems of your choosing.
 
 **Transformation** - it is converting the data from input connector to the data format acceptable by Output Connector using Python code. Below is an example of a simple transformation:
 
