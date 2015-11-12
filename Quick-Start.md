@@ -3,13 +3,14 @@
 
 # Basic Concepts
 ##Microservice 
-Main part of the c-534.io platform. Can connect to almost any REST API available. It consists of 3 main parts: Input Connector, Transormation and Output Connector. See a diagram below:
+Main part of the c-534.io platform. Can connect to almost any REST API available. Basically a Microservice consists of 3 main parts: **Input Connector**, **Transormation** and **Output Connector**. See a diagram below:
 ![](https://github.com/C-534/documentation/blob/master/images/02_microservice_diagram.png)
 
-##Input/Output connector
-It's the mechanism used to exchange messages between systems of your choosing.
+##Input connector
+It's the mechanism used to receive or send the data to the external system (e.g. using REST API). Source of the data is an "out_dict" variable from the **Transformation**.
 
-**Transformation** - it is converting the data from input connector to the data format acceptable by Output Connector using Python code. Below is an example of a simple transformation:
+##Transformation
+It's converting the data from input connector to the data format acceptable by Output Connector using Python code. Below is an example of a simple transformation:
 
 ```Python
 servicenow_notification = in_dict.get('data')
@@ -22,8 +23,5 @@ out_dict = {
 }
 ```
 
-4. **Konektor wyjściowy** jest to część mikro serwisu, odpowiedzialna za wysyłanie danych. Obsługuje tylko jeden format danych.
-    
-5.  **Konektor aktywny** (webhook) jest to konektor, który jest uruchamiany ręcznie  przez użytkownika.
-
-6. **Konektor pasywny** (trigger) jest to konektor, który może być uruchomiony automatycznie przez inny mikro serwis, zgodnie z harmonogramem.
+##Output connector
+It's the mechanism used to send the data to the external system (e.g. using REST API). 
