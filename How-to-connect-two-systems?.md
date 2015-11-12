@@ -1,4 +1,6 @@
-``In this example I'll show you how to connect Zendesk with LeanKit using **c-534.io** platform.
+# How to connect two systems? #
+
+In this example I'll show you how to connect Zendesk with LeanKit using **c-534.io** platform.
 
 Thanks to this integration you'll be able to get all of your tickets from Zendesk and create 1 card in LeanKit for every ticket.
 
