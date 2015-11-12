@@ -4,7 +4,7 @@
 ## 2. Basic Concepts.
 1. **Microservice** - main part of the c-534.io platform with ability to use almost any REST API available.
 
-
+![](https://github.com/C-534/documentation/blob/master/images/02_microservice_diagram.png)
 
 2. **Transformacja** jest to konwersja formatu danych otrzymanych przez konektor wejściowy do formatu danych, które mają być przesłane przez konektor wyjściowy.
 
