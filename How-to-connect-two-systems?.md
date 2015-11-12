@@ -55,6 +55,7 @@ Let's start!
 }
 ```
 6. As an Onput Connector choose "Leankit Kanban, v1.0". 
+7. Paste those input connector settings (fill in with your LeanKit account details):
 ```json
 {
     "command":"AddCards",
@@ -66,7 +67,6 @@ Let's start!
     },
     "user":{
         "login":"INSERT_YOUR_EMAIL_HERE,
-        "password":"INSERT_YOUR_PASSWORD_HERE"
     }
 }
 ```
