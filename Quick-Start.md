@@ -1,8 +1,10 @@
 ## 1. Welcome.
-C-534 jest aplikacja internetową, która służy do integracji z różnymi api. 
+**c-534.io is an Integration Platform as a Service to easily connect systems using REST API.**
 
 ## 2. Basic Concepts.
-1. **Mikro serwis**  jest to główna część oprogramowania, odpowiedzialna za całą integracje platformy c-534 z      systemami zewnętrznymi. Składa się z konektora wejściowego, transformacji i konektora wyjściowego.
+1. **Microservice** - main part of the c-534.io platform with ability to use almost any REST API available.
+
+
 
 2. **Transformacja** jest to konwersja formatu danych otrzymanych przez konektor wejściowy do formatu danych, które mają być przesłane przez konektor wyjściowy.
 
