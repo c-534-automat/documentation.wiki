@@ -16,7 +16,8 @@ out_dict = {
   "Description": servicenow_notification.get('description'),
   "TypeId": 246277520,
   "Priority": 1 
-}```
+}
+```
 
 3. **Konektor wejściowy** jest to część mikro serwisu, odpowiedzialna za pobieranie, wysyłanie danych. Obsługuje tylko jeden format danych.
 
