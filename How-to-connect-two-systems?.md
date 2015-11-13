@@ -17,7 +17,7 @@ Let's start!
 
 1. Login to your **c-534.io** account.
 2. On the left sidebar click "Microservices".
-![](https://github.com/C-534/documentation/raw/master/images/01_new_microservice.png)
+![](https://github.com/C-534/documentation/blob/master/images/01_navbar_microservice.png)
 3. Fill in the "Microservice name" with e.g. "Get all Zendesk tickets and create cards in LeanKit".
 4. As an Input Connector choose "Zendesk, v1.0". 
 5. Paste those input connector settings (fill in with your Zendesk account details):
