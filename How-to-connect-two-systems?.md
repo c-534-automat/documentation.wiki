@@ -1,71 +1,63 @@
 # How to connect two systems? #
 
-In this example I'll show you how to connect Zendesk with LeanKit using **c-534.io** platform.
+In this example I'll show you how to connect Zendesk with LeanKit using **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** platform.
 
 Thanks to this integration you'll be able to get all of your tickets from Zendesk and create 1 card in LeanKit for every ticket.
 
-In order to create this integration on your **c-534.io** account you'll need to create one microservice.
+In order to create this integration on your **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account you'll need to create one microservice.
 
 What you'll need to proceed:
-* **c-534.io** account
-* **Zendesk** account with at least one ticket created
-* **LeanKit** account
+* **<a href="http://app.c-534.io" target="_blank">c-534.io</a>** account
+* **<a href="http://www.zendesk.com" target="_blank">Zendesk</a>** account with at least one ticket created
+* **<a href="http://leankit.com" target="_blank">LeanKit</a>** account
 
 Let's start!
 
-### 1. How to create a microservice.
+### 1. How to create a Microservice in c-534.io.
 
-1. Login to your **c-534.io** account.
+1. Login to your **[c-534.io](app.c-534.io)** account.
 2. On the left sidebar click "Microservices".
-![](https://github.com/C-534/documentation/blob/master/images/01_navbar_microservice.png)
+<div style="text-align:center"><img src ="https://github.com/C-534/documentation/blob/master/images/01_navbar_microservice.png" /></div>
 3. Fill in the "Microservice name" with e.g. "Get all Zendesk tickets and create cards in LeanKit".
 4. As an Input Connector choose "Zendesk, v1.0". 
 5. Paste those input connector settings (fill in with your Zendesk account details):
 ```json
 {
-  "api_url":"https://INSERT_YOUR_DOMAIN_HERE.zendesk.com/api/v2",
-  "api_method":"/tickets.json",
-  "http_method":"POST",
-  "headers":{},
-  "user":{
-    "email":"INSERT_YOUR_EMAIL_HERE",
-    "api_token":"INSERT_YOUR_API_TOKEN_HERE"
+  "api_url": "https://INSERT_YOUR_DOMAIN_HERE.zendesk.com/api/v2",
+  "api_method": "/tickets.json",
+  "http_method": "POST",
+  "headers": {},
+  "user": {
+    "email": "INSERT_YOUR_EMAIL_HERE",
+    "api_token": "INSERT_YOUR_API_TOKEN_HERE"
   },
-  "rest_data":{
-    "ticket":{
-      "tags":[
-        "tag_printer",
-        "tag_fire"
-      ],
-      "subject":"My printer is on fire!",
-      "comment":{
-        "body":"The smoke is very colorful."
-      },
+  "rest_data": {
+    "ticket": {
+      "tags": ["tag_printer", "tag_fire"],
+      "subject": "My printer is on fire!",
+      "comment": {"body": "The smoke is very colorful."},
       "requester":{
-        "email":"thecustomer@domain.com",
-        "name":"The Customer"
+        "email": "thecustomer@domain.com",
+        "name": "The Customer"
       },
-      "priority":"high"
+      "priority": "high"
     }
   },
-  "error_codes":[
-    404,
-    500
-  ]
+  "error_codes": [404, 500]
 }
 ```
 6. As an Onput Connector choose "Leankit Kanban, v1.0". 
 7. Paste those input connector settings (fill in with your LeanKit account details):
 ```json
 {
-    "command":"AddCards",
-    "url":"INSERT_YOUR_HOSTNAME_HERE",
-    "optional":{
-        "board_id":"INSERT_BOARD_ID_HERE",
-        "lane_id":"INSERT_LANE_ID_HERE",
-        "position":"INSERT_POSITION_CARD_IN_BOARD_HERE"
+    "command": "AddCards",
+    "url": "INSERT_YOUR_HOSTNAME_HERE",
+    "optional": {
+        "board_id": "INSERT_BOARD_ID_HERE",
+        "lane_id": "INSERT_LANE_ID_HERE",
+        "position": "INSERT_POSITION_CARD_IN_BOARD_HERE"
     },
-    "user":{
+    "user": {
         "login": "INSERT_YOUR_LOGIN_HERE",
         "password": "INSERT_YOUR_PASSWORD_HERE"
     }
