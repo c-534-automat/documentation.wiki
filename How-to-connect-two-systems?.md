@@ -11,16 +11,17 @@ What you'll need to proceed:
 * **<a href="http://www.zendesk.com" target="_blank">Zendesk</a>** account with at least one ticket created
 * **<a href="http://leankit.com" target="_blank">LeanKit</a>** account
 
-Let's start!
+Let's start!1. 
 
 ### 1. How to create a Microservice in c-534.io.
-
-1. Login to your **[c-534.io](app.c-534.io)** account.
-2. On the left sidebar click "Microservices".
-<div style="text-align:center"><img src ="https://github.com/C-534/documentation/blob/master/images/01_navbar_microservice.png" /></div>
-3. Fill in the "Microservice name" with e.g. "Get all Zendesk tickets and create cards in LeanKit".
-4. As an Input Connector choose "Zendesk, v1.0". 
-5. Paste those input connector settings (fill in with your Zendesk account details):
+<ol>
+<li>Login to your <b><a href="http://app.c-534.io" target="_blank">c-534.io</a></b> account.</li>
+<li>On the left sidebar click "<b>Microservices</b>".
+<div style="text-align:center"><img src ="https://github.com/C-534/documentation/blob/master/images/01_navbar_microservice.png" /></div></li>
+<li>Fill in the "<b>Microservice name</b>" with e.g. "Get all Zendesk tickets and create cards in LeanKit".</li>
+<li>As an <b>Input Connector</b> choose "<b>Zendesk, v1.0</b>".</li>
+<li>Paste these <b>Input Connector</b> settings (fill in with your Zendesk account details):</li>
+</ol>
 ```json
 {
   "api_url": "https://INSERT_YOUR_DOMAIN_HERE.zendesk.com/api/v2",
@@ -46,8 +47,10 @@ Let's start!
   "error_codes": [404, 500]
 }
 ```
-6. As an Onput Connector choose "Leankit Kanban, v1.0". 
-7. Paste those input connector settings (fill in with your LeanKit account details):
+<ol start=6>
+<li>As an <b>Output Connector</b> choose "<b>Leankit Kanban, v1.0</b>".</li>
+<li>Paste these <b>Output Connector</b> settings (fill in with your LeanKit account details):</li>
+</ol>
 ```json
 {
     "command": "AddCards",
@@ -63,40 +66,31 @@ Let's start!
     }
 }
 ```
-
-8. Click "Save".
-9. Click "Transformation" and paste this code:
+<ol start=8>
+<li>Click "<b>Save</b>".</li>
+<li>Click "<b>Transformation</b>" tab and paste this Python code (fill in with your LeanKit card type):</li>
+</ol>
 ```Python
-cards = []
-for card in in_dict['cards']:
-    tags = ','.join([obj['name'] for obj in card['labels']])
-    if card['due']:
-        parts = card['due'][:10].split('-')
-        due_date = '/'.join([parts[1], parts[2], parts[0]])
-    else:
-        due_date = None
-    cards.append({
-        'TypeId': INSERT_LEANKT_TYPE_CARD_HERE,
-        'Title': card['name'],
-        'Description': card['desc'],
-        'DueDate': due_date,
-        'Tags': tags,
-        'ExternalSystemUrl': card['shortUrl']
-    })
-
-out_dict = {'data': cards}
+ticket = in_dict['ticket']
+tags = ','.join(ticket['tags'])
+parts = ticket['created_at'][:10].split('-')
+start_date = '/'.join([parts[1], parts[2], parts[0]])
+out_dict = {
+    'TypeId': INSERT_LEANKIT_TYPE_CARD_HERE,
+    'Title': ticket['subject'],
+    'Description': ticket['description'],
+    'StartDate': start_date,
+    'DueDate': start_date,
+    'Tags': tags,
+    'Priority': ticket['priority'],
+    'ExternalSystemUrl': ticket['url']
+}
 ```
-9. On the Microservices list find newly created Microservice.
 
-Now you are all set! You can now run your Microservice. Just hit "Run":
+Now you are all set! You can now run your Microservice. Just hit "Run".
 
-Please wait approx. 2-3 seconds and check Microservice logs:
+Please wait approx. 2-3 seconds and check Microservice logs by hitting the **Logs** tab.
 
-9. Na liście odnajdujemy nasz mikroserwis i klikamy w jego nazwę.
-10. Przechodzimy na zakładkę "Tranformations", gdzie piszemy kod transformacji w języku python. 
-11. Klikamy przycisk "Save" i pózniej "Run". 
-            * Istnieje możliwość uruchomienia mikro serwisu klikając ikonę play na liście przy stworzonym mikro serwisie.
-        
 ### 2. Wynik uruchomienia.
 Wynik uruchomienia procesu można zobaczyć klikając w zakładkę "Monitoring", a następnie w zakładkę "Logs". Z listy dostępnych mikro serwisów wybieramy stworzony wcześniej mikro serwis i klikamy przycisk "Search". Wynik uruchomienia procesu jest także dostępny w kolumnie "Result" lub w zakładce "Logs" po kliknięciu w nazwę naszego mikro serwisu na liście wszystkich mikro serwisów.
 
