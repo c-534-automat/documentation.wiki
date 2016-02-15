@@ -1,4 +1,4 @@
-In order to connect your <a href="https://www.zendesk.com/" target="_blank">Zendesk</a> app with any other app, you should setup your Zendesk account to allow **<a href="https://app.c-534.io" target="_blank">c-534.io</a>** to your Zendesk account.
+In order to connect your <a href="https://www.zendesk.com/" target="_blank">Zendesk</a> app with any other app, you should setup your Zendesk account to allow **<a href="https://app.c-534.io" target="_blank">c-534.io</a>** to access your Zendesk account.
 
 You must have administrator permissions in Zendesk to set up the account.
 
