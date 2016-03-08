@@ -1,4 +1,4 @@
-<p align="center">
+<p align="right">
 <img src="https://raw.githubusercontent.com/c-534-automat/documentation/master/images/logo_c-534io.png" align="center" height="150" >
 </a></p>
 
