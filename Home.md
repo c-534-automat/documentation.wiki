@@ -1,6 +1,6 @@
-<div style="width: 100%"><a href="http://c-534.io">
+<p align="center">
 <img src="https://raw.githubusercontent.com/c-534-automat/documentation/master/images/logo_c-534io.png" align="center" height="150" >
-</a></div>
+</a></p>
 
 ### What is c-534.io?
 
