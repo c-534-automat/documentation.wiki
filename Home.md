@@ -2,6 +2,7 @@
 <a href="http://c-534.io">
 <img src="https://raw.githubusercontent.com/c-534-automat/documentation/master/images/logo_c-534io.png">
 </a></p>
+<br />
 
 ### What is c-534.io?
 
