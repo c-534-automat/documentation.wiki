@@ -8,6 +8,7 @@ It's an API integration platform that helps developers & DevOps with their work 
 * sending real-time alerts of success & errors
 * giving scalability thanks to Google App Engine base
 * smooth work thanks to standard Python language base
+
 To learn more about how c-534.io platform works, choose a topic from our sidebar. 
 
 To start you API integration click [here - app.c-534.io/profile/register](https://app.c-534.io/profile/register)
