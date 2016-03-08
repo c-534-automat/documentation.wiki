@@ -13,7 +13,7 @@ DOCS
 * [Zendesk](https://github.com/c-534-automat/documentation/wiki/How-to-setup-Zendesk)
 
 
-**[Templates](https://github.com/c-534-automat/templates/wiki)**
+**[Integrations templates](https://github.com/c-534-automat/templates/wiki)**
 * [MYOB Exo and Pipedrive integration](https://github.com/c-534-automat/templates/wiki/MYOB-Exo-and-Pipedrive-integration)
 * [Salesforce and Pipedrive integration](https://github.com/c-534-automat/templates/wiki/Salesforce-and-Pipedrive-integration)
 * [ServiceNow and LeanKit integration](https://github.com/c-534-automat/templates/wiki/ServiceNow-and-LeanKit-integration)
