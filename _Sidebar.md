@@ -1,5 +1,4 @@
 ![c-534.io logo](https://raw.githubusercontent.com/c-534-automat/documentation/master/images/logo_c-534io.png)
-### 
 
 **[Home](https://github.com/c-534-automat/documentation/wiki)**  
 * [Quick-Start](https://github.com/c-534-automat/documentation/wiki/Quick-Start)
