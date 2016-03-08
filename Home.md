@@ -11,7 +11,7 @@ It's an API integration platform that helps developers & DevOps with their work 
 
 To learn more about how c-534.io platform works, choose a topic from our sidebar. 
 
-### To start you API integration click [here - app.c-534.io/profile/register](https://app.c-534.io/profile/register).
+#### To start you API integration click [here - app.c-534.io/profile/register](https://app.c-534.io/profile/register).
 
 #### Visit our website **[c-534.io](http://c-534.io)** & Twitter account [@c534io](https://twitter.com/c534io).
 
