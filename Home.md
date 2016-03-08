@@ -1,6 +1,5 @@
 [![](https://raw.githubusercontent.com/c-534-automat/documentation/master/images/logo_c-534io.png)](http://c-534.io)
-
-
+  
 
 ### What is c-534.io?
 
