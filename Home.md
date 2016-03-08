@@ -1,9 +1,16 @@
 ![](https://raw.githubusercontent.com/c-534-automat/documentation/master/images/logo_c-534io.png)
 
-**c-534.io** is an Integration Platform as a Service to easily connect systems using REST API.
+# What is **c-534.io**?
 
-Welcome to the **c-534.io** wiki. Please choose your topic from the sidebar on the right.
+It's an API integration platform that helps developers & DevOps with their work by:
 
-To start you API integration click [here - app.c-534.io/profile/register](https://app.c-534.io/profile/register) 
+* making it  possible to integrate multiple applications
+* sending real-time alerts of success & errors
+* giving scalability thanks to Google App Engine base
+* smooth work thanks to standard Python language base
+To learn more about how c-534.io platform works, choose a topic from our sidebar. 
 
-To learn more about our platform - go to **[c-534.io](http://c-534.io)**
+To start you API integration click [here - app.c-534.io/profile/register](https://app.c-534.io/profile/register)
+
+Visit our website **[c-534.io](http://c-534.io)** & Twitter account [@c534io](https://twitter.com/c534io)
+
