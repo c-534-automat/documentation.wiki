@@ -2,8 +2,8 @@
     
   
 
-### What is c-534.io?====
-====
+### What is c-534.io?
+~~~~
 It's an API integration platform that helps developers & DevOps with their work by:
 
 * making it  possible to integrate multiple applications
