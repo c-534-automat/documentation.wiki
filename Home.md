@@ -1,7 +1,7 @@
 [![](https://raw.githubusercontent.com/c-534-automat/documentation/master/images/logo_c-534io.png)](http://c-534.io)
    
 
-<img src="https://raw.githubusercontent.com/c-534-automat/documentation/master/images/logo_c-534io.png" align="left" height="48" width="48" >
+<img src="https://raw.githubusercontent.com/c-534-automat/documentation/master/images/logo_c-534io.png" align="center" height="100" >
 
 ### What is c-534.io?
 
